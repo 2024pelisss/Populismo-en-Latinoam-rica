@@ -1,0 +1,77 @@
+pais,inicio_mandato,calificacion
+Argentina,2002,0.533333333333333
+Argentina,2003,0.25
+Argentina,2008,0.0
+Argentina,2011,0.1875
+Argentina,2016,0.0375
+Bolivia,2002,0.225
+Bolivia,2003,0.125
+Bolivia,2006,1.5
+Bolivia,2010,1.0
+Bolivia,2015,1.4625
+Brazil,2003,0.25
+Brazil,2011,0.0
+Brazil,2015,0.3375
+Brazil,2016,0.0
+Brazil,2019,0.5
+Chile,2000,0.083333333333333
+Chile,2006,0.0
+Chile,2010,0.0
+Chile,2014,0.2125
+Chile,2018,0.15
+Colombia,2002,0.0
+Colombia,2010,0.0
+Colombia,2014,0.0625
+Costa Rica,2002,0.222222222222222
+Costa Rica,2006,0.0
+Costa Rica,2010,0.0
+Costa Rica,2014,0.4
+Dominican Republic,2000,0.075
+Dominican Republic,2004,0.25
+Dominican Republic,2008,0.25
+Dominican Republic,2012,0.175
+Dominican Republic,2016,0.375
+Ecuador,2000,0.233333333333333
+Ecuador,2003,0.966666666666667
+Ecuador,2005,0.388888888888889
+Ecuador,2007,1.25
+Ecuador,2009,1.73333333333333
+Ecuador,2013,1.525
+Ecuador,2017,0.1875
+El Salvador,2004,0.583333333333333
+El Salvador,2009,0.625
+El Salvador,2014,0.625
+El Salvador,2019,0.5
+Guatemala,2004,0.0
+Guatemala,2008,0.125
+Guatemala,2012,0.35
+Guatemala,2016,0.15
+Honduras,2002,0.0
+Honduras,2006,0.5
+Honduras,2010,0.333333333333333
+Honduras,2014,0.4625
+Mexico,2001,0.25
+Mexico,2007,0.125
+Mexico,2013,0.0
+Mexico,2019,0.9625
+Nicaragua,2002,0.0
+Nicaragua,2007,1.25
+Nicaragua,2012,1.0
+Nicaragua,2017,0.85
+Panama,2004,0.222222222222222
+Panama,2009,0.5
+Panama,2014,0.25
+Paraguay,2003,0.5
+Paraguay,2008,0.0
+Paraguay,2012,0.0
+Paraguay,2013,0.2375
+Peru,2001,0.333333333333333
+Peru,2006,1.0
+Peru,2011,0.5
+Peru,2016,0.0375
+Uruguay,2000,0.216666666666667
+Uruguay,2005,0.25
+Uruguay,2010,0.125
+Uruguay,2015,0.2125
+Venezuela,2007,1.75
+Venezuela,2013,1.66666666666667
